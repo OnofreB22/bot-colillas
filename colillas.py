@@ -114,8 +114,6 @@ try:
     finally:
         driver.quit()
 
-    driver.quit()
-
     pdfs = glob.glob(os.path.join(BASE_DIR, "*.pdf"))
 
     # Ordenar por fecha de modificación (el último primero)
